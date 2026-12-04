@@ -1,5 +1,305 @@
 [
   {
+    "title": "Pakistan app offers women, transgender community safer rides",
+    "video_id": "0NXntOP8yy8",
+    "published": "2026-12-04T06:47:34+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "06:47:34",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=0NXntOP8yy8"
+  },
+  {
+    "title": "ဧရာဝတီတိုင်းမှာ ပေါ်ဆန်းစပါးဈေး ကျဆင်းနေပြီး တောင်သူတွေ အခက်တွေ့- DVB News",
+    "video_id": "xdOFeVvFJAc",
+    "published": "2026-12-04T06:45:34+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "06:45:34",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=xdOFeVvFJAc"
+  },
+  {
+    "title": "(ချင်း) တိုင်းရင်းသားဘာသာ သတင်းအစီအစဉ် - DVB",
+    "video_id": "PRnVlwQQIdU",
+    "published": "2026-12-04T06:15:04+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "06:15:04",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=PRnVlwQQIdU"
+  },
+  {
+    "title": "Khit Thit Afternoon News | 4 December 2026",
+    "video_id": "o84H9wssCuQ",
+    "published": "2026-12-04T06:00:00+00:00",
+    "channel": "Khit Thit Media",
+    "channel_id": "UCktBWlYbAf4en-pWyyTqRwg",
+    "time": "06:00:00",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=o84H9wssCuQ"
+  },
+  {
+    "title": "Arrow 4 ဒုံးခွင်းစနစ် စမ်းသပ်မှုများ အစ္စရေး ထုတ်ပြန်- DVB News",
+    "video_id": "xMSNy1H-AqA",
+    "published": "2026-12-04T05:45:03+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "05:45:03",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=xMSNy1H-AqA"
+  },
+  {
+    "title": "အမျိုးသမီးများအပေါ် အကြမ်းဖက်မှု ပပျောက်ရေး ၁၆ ရက်တာ လှုပ်ရှားမှု- DVB News",
+    "video_id": "0Ikl8qyqA8M",
+    "published": "2026-12-04T05:15:10+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "05:15:10",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=0Ikl8qyqA8M"
+  },
+  {
+    "title": "DVB Digital မနက် ၁၁ နာရီ သတင်း (၄ ရက် ဒီဇင်ဘာလ ၂၀၂၆)",
+    "video_id": "C4G4AIaH5EY",
+    "published": "2026-12-04T04:30:11+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "04:30:11",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=C4G4AIaH5EY"
+  },
+  {
+    "title": "ခရစ္စမတ်သစ်ပင်အများဆုံးအိမ်",
+    "video_id": "_STnWeqJeUU",
+    "published": "2026-12-04T03:48:47+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "03:48:47",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=_STnWeqJeUU"
+  },
+  {
+    "title": "နေ့စဉ် မိုးလေဝသ ခန့်မှန်းချက် - DVB Weather (၄ ရက် ဒီဇင်ဘာလ ၂၀၂၆ မနက်ပိုင်း)",
+    "video_id": "lp9PGNalDXs",
+    "published": "2026-12-04T03:45:24+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "03:45:24",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=lp9PGNalDXs"
+  },
+  {
+    "title": "ငွေဈေး ရွှေဈေး (၄ ရက် ဒီဇင်ဘာလ ၂၀၂၆ မနက်ပိုင်း)",
+    "video_id": "EukbJ-qO3Sg",
+    "published": "2026-12-04T03:27:55+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "03:27:55",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=EukbJ-qO3Sg"
+  },
+  {
+    "title": "ရခိုင်မှာ နိုဝင်ဘာလအတွင်း ဗုံးကြဲမှုကြောင့် အရပ်သား ထိခိုက်သေဆုံးသူ ၂၃၆ ဦးရှိ",
+    "video_id": "C4mGhv_NJqM",
+    "published": "2026-12-04T03:27:16+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "03:27:16",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=C4mGhv_NJqM"
+  },
+  {
+    "title": "DVB TV ‌နေ့လယ်ခင်း သတင်း တိုက်ရိုက်ထုတ်လွှင့်ချက် #LIVE (၄ ရက် ဒီဇင်ဘာလ ၂၀၂၆)",
+    "video_id": "_aXTawH57NQ",
+    "published": "2026-12-04T03:18:31+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "03:18:31",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=_aXTawH57NQ"
+  },
+  {
+    "title": "မသန်စွမ်းကလေးတွေ အထောက်အကူပြုပစ္စည်းရဖို့ အတားအဆီးနဲ့ ရင်ဆိုင်နေရ- DVB News",
+    "video_id": "BdZpmSFf93M",
+    "published": "2026-12-04T02:59:20+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "02:59:20",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=BdZpmSFf93M"
+  },
+  {
+    "title": "Khit Thit Morning News | 4 December 2026",
+    "video_id": "sjnOoRFmHBA",
+    "published": "2026-12-04T02:00:11+00:00",
+    "channel": "Khit Thit Media",
+    "channel_id": "UCktBWlYbAf4en-pWyyTqRwg",
+    "time": "02:00:11",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=sjnOoRFmHBA"
+  },
+  {
+    "title": "ဖမ်းဝရမ်းထုတ်ခံထားရတဲ့ BGF ဗိုလ်မှုးစောမုတ်သုန်ကို ဘာကြောင့်ရာထူးက ဖယ်တာလဲ- DVB News",
+    "video_id": "tEErN0HwPTg",
+    "published": "2026-12-04T02:00:07+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "02:00:07",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=tEErN0HwPTg"
+  },
+  {
+    "title": "မိုးကြီးလို့ တဲတွေနဲ့ဆေးရုံမှာရေလျှံ - BBC News မြန်မာ",
+    "video_id": "IHR-ARKcbI0",
+    "published": "2026-12-04T01:00:09+00:00",
+    "channel": "BBC News မြန်မာ",
+    "channel_id": "UCd9maKo3B6jX8pCPzLa2hvA",
+    "time": "01:00:09",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=IHR-ARKcbI0"
+  },
+  {
+    "title": "ဒီဇင်ဘာလ ၄ ရက်၊ သောကြာနေ့ မနက်ပိုင်း မဇ္ဈိမရေဒီယိုအစီအစဉ်",
+    "video_id": "bfsZ721TPHE",
+    "published": "2026-12-04T00:30:10+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "00:30:10",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=bfsZ721TPHE"
+  },
+  {
+    "title": "DVB Digital မနက် ၇ နာရီ သတင်း (၄ ရက် ဒီဇင်ဘာလ ၂၀၂၆)",
+    "video_id": "AEqIiWUl1jk",
+    "published": "2026-12-04T00:30:08+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "00:30:08",
+    "date": "2026-12-04",
+    "youtube_link": "https://www.youtube.com/watch?v=AEqIiWUl1jk"
+  },
+  {
+    "title": "DVB TV 📺 နိုင်ငံတကာ သတင်း 🌎 (World News Morning December 4rd) 📣",
+    "video_id": "apehXU9Ajb4",
+    "published": "2026-12-03T23:30:09+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "23:30:09",
+    "date": "2026-12-03",
+    "youtube_link": "https://www.youtube.com/watch?v=apehXU9Ajb4"
+  },
+  {
+    "title": "မော်လူးမြို့အနီး တိုက်ပွဲဆက်ဖြစ်နေ - DVB News",
+    "video_id": "gDckb6th37c",
+    "published": "2026-12-03T15:30:07+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "15:30:07",
+    "date": "2026-12-03",
+    "youtube_link": "https://www.youtube.com/watch?v=gDckb6th37c"
+  },
+  {
+    "title": "ကုလသမဂ္ဂမှာ သံအမတ်ကြီး  ဦးကျော်မိုးထွန်း မြန်မာ ကိုယ်စားပြုခွင့်ဆက်ရနေ - ဘီဘီစီမြန်မာတီဗီ",
+    "video_id": "cVZGyFKmWKo",
+    "published": "2026-12-03T14:32:13+00:00",
+    "channel": "BBC News မြန်မာ",
+    "channel_id": "UCd9maKo3B6jX8pCPzLa2hvA",
+    "time": "14:32:13",
+    "date": "2026-12-03",
+    "youtube_link": "https://www.youtube.com/watch?v=cVZGyFKmWKo"
+  },
+  {
+    "title": "Today Top Stories 3 December",
+    "video_id": "cm-L1bQkY38",
+    "published": "2026-12-03T14:30:24+00:00",
+    "channel": "Khit Thit Media",
+    "channel_id": "UCktBWlYbAf4en-pWyyTqRwg",
+    "time": "14:30:24",
+    "date": "2026-12-03",
+    "youtube_link": "https://www.youtube.com/watch?v=cm-L1bQkY38"
+  },
+  {
+    "title": "အယ်လ်နီညို လာမယ့် သီတင်းပတ်တွေမှာ ပိုပြင်းထန်လာနိုင် - ဘီဘီစီမြန်မာပိုင်း ရေဒီယိုအစီအစဥ်",
+    "video_id": "wob-zhjBTco",
+    "published": "2026-12-03T13:46:58+00:00",
+    "channel": "BBC News မြန်မာ",
+    "channel_id": "UCd9maKo3B6jX8pCPzLa2hvA",
+    "time": "13:46:58",
+    "date": "2026-12-03",
+    "youtube_link": "https://www.youtube.com/watch?v=wob-zhjBTco"
+  },
+  {
+    "title": "ဒီဇင်ဘာလ ၃ ရက် ၊ ည ၇ နာရီ မဇ္ဈိမ သတင်းအစီအစဉ်",
+    "video_id": "5_kH4UqgrKw",
+    "published": "2026-12-03T13:06:36+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "13:06:36",
+    "date": "2026-12-03",
+    "youtube_link": "https://www.youtube.com/watch?v=5_kH4UqgrKw"
+  },
+  {
+    "title": "ဒီဇင်ဘာလ ၃ ရက်၊ ည ၇ နာရီ ၊ The Mizzima Prime Time မဇ္ဈိမ သတင်းအစီအစဉ်",
+    "video_id": "eWt-QXchdro",
+    "published": "2026-12-03T12:53:02+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "12:53:02",
+    "date": "2026-12-03",
+    "youtube_link": "https://www.youtube.com/watch?v=eWt-QXchdro"
+  },
+  {
+    "title": "Russian attacks on Ukraine leave dozens dead, German embassy hit",
+    "video_id": "FNCV2ggcIn4",
+    "published": "2026-12-03T11:44:03+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "11:44:03",
+    "date": "2026-12-03",
+    "youtube_link": "https://www.youtube.com/watch?v=FNCV2ggcIn4"
+  },
+  {
+    "title": "#WallStreet pays tribute to #investing legend #WarrenBuffett",
+    "video_id": "grVMsG5eWMo",
+    "published": "2026-12-03T11:15:43+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "11:15:43",
+    "date": "2026-12-03",
+    "youtube_link": "https://www.youtube.com/watch?v=grVMsG5eWMo"
+  },
+  {
+    "title": "ဒီဇင်ဘာလ ၃ ရက်နေ့၊ ညနေ ၅ နာရီထိ နောက်ဆုံးရငွေစျေးနှုန်းများ",
+    "video_id": "jBK0XXpXR0o",
+    "published": "2026-12-03T11:04:14+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "11:04:14",
+    "date": "2026-12-03",
+    "youtube_link": "https://www.youtube.com/watch?v=jBK0XXpXR0o"
+  },
+  {
+    "title": "Khit Thit Evening News | 3 December 2026",
+    "video_id": "dHt1ZvK_QsI",
+    "published": "2026-12-03T11:00:15+00:00",
+    "channel": "Khit Thit Media",
+    "channel_id": "UCktBWlYbAf4en-pWyyTqRwg",
+    "time": "11:00:15",
+    "date": "2026-12-03",
+    "youtube_link": "https://www.youtube.com/watch?v=dHt1ZvK_QsI"
+  },
+  {
+    "title": "ဒီဇင်ဘာလ ၃ ရက်နေ့ ၊ ညနေ ၅ နာရီထိ နောက်ဆုံးရ စျေးနှုန်းများ",
+    "video_id": "yHyA2witvJE",
+    "published": "2026-12-03T10:53:26+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "10:53:26",
+    "date": "2026-12-03",
+    "youtube_link": "https://www.youtube.com/watch?v=yHyA2witvJE"
+  },
+  {
     "title": "အလုပ်ခွင်မှာ မလုံခြုံရင် နှုတ်ဆိတ်မနေပါနဲ့",
     "video_id": "PLV1L0n1fxI",
     "published": "2026-12-03T10:23:16+00:00",
@@ -1698,305 +1998,5 @@
     "time": "13:31:35",
     "date": "2026-11-29",
     "youtube_link": "https://www.youtube.com/watch?v=KijqHRWobbk"
-  },
-  {
-    "title": "လူမျိုးသုဥ်း သတ်ဖြတ်မှု ဘယ်လိုကျူးလွန်ခဲ့သလဲ",
-    "video_id": "ATpIkZlSruc",
-    "published": "2026-11-29T12:42:44+00:00",
-    "channel": "MizzimaTV",
-    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
-    "time": "12:42:44",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=ATpIkZlSruc"
-  },
-  {
-    "title": "How Rohingya Lost Their Citizenship in Myanmar: The Untold History",
-    "video_id": "oIbpECdkyJg",
-    "published": "2026-11-29T12:41:35+00:00",
-    "channel": "MizzimaTV",
-    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
-    "time": "12:41:35",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=oIbpECdkyJg"
-  },
-  {
-    "title": "DVB Digital ည ၇ နာရီ သတင်း (၂၉ ရက် နိုဝင်ဘာလ ၂၀၂၆)",
-    "video_id": "RO_AbM652gE",
-    "published": "2026-11-29T12:30:10+00:00",
-    "channel": "DVB TV News",
-    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
-    "time": "12:30:10",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=RO_AbM652gE"
-  },
-  {
-    "title": "အမျိုးသမီးတွေအပေါ် အကြမ်းဖက်မှုနဲ့ နေစရိတ်မြင့်တက်မှု ပါရီမှာ ဆန္ဒပြ🌏 နိုင်ငံတကာ သတင်းများ- DVB News",
-    "video_id": "6ibhMNv6Zl0",
-    "published": "2026-11-29T12:00:09+00:00",
-    "channel": "DVB TV News",
-    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
-    "time": "12:00:09",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=6ibhMNv6Zl0"
-  },
-  {
-    "title": "အိန္ဒိယနှင့် ဥရောပ စီးပွားရေးနှင့် ကုန်သွယ်ရေး ဆက်ဆံမှု တိုးချဲ့ခြင်း| My India",
-    "video_id": "skZA4zgSECg",
-    "published": "2026-11-29T11:29:43+00:00",
-    "channel": "MizzimaTV",
-    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
-    "time": "11:29:43",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=skZA4zgSECg"
-  },
-  {
-    "title": "နိုင်ငံတကာဥပဒေနှင့် နေ့စဉ်ရှင်သန်ရပ်တည်ရေးကြား | တပတ်တာမြန်မာ့အရေး (နိုဝင်ဘာ ၂၂–၂၈၊ ၂၀၂၆)",
-    "video_id": "qAnSupfGKzA",
-    "published": "2026-11-29T11:08:40+00:00",
-    "channel": "MizzimaTV",
-    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
-    "time": "11:08:40",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=qAnSupfGKzA"
-  },
-  {
-    "title": "Khit Thit Evening News | 29 November 2026",
-    "video_id": "CH-WvzoKpz4",
-    "published": "2026-11-29T11:00:30+00:00",
-    "channel": "Khit Thit Media",
-    "channel_id": "UCktBWlYbAf4en-pWyyTqRwg",
-    "time": "11:00:30",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=CH-WvzoKpz4"
-  },
-  {
-    "title": "ကျိုက်ထိုနဲ့ ရွှေကျင်တိုက်ပွဲတွေမှာ  စစ်အာဏာရှင်တပ်ဘက်မှ ၄၂ ဦး သေဆုံး- DVB News",
-    "video_id": "GcXa4RXIT8A",
-    "published": "2026-11-29T10:42:48+00:00",
-    "channel": "DVB TV News",
-    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
-    "time": "10:42:48",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=GcXa4RXIT8A"
-  },
-  {
-    "title": "Between International Law and Everyday Survival: Weekly Myanmar Affairs (Nov 22–28, 2026)",
-    "video_id": "L4nYge3S0EY",
-    "published": "2026-11-29T10:22:43+00:00",
-    "channel": "MizzimaTV",
-    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
-    "time": "10:22:43",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=L4nYge3S0EY"
-  },
-  {
-    "title": "ငွေဈေး ရွှေဈေး (၂၉ ရက် နိုဝင်ဘာလ ၂၀၂၆ ညနေပိုင်း)",
-    "video_id": "EhgNJx_Qry8",
-    "published": "2026-11-29T09:45:18+00:00",
-    "channel": "DVB TV News",
-    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
-    "time": "09:45:18",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=EhgNJx_Qry8"
-  },
-  {
-    "title": "Between International Law and Everyday Survival: Weekly Myanmar Affairs (Nov 22–28, 2026)",
-    "video_id": "H83adMeFbLI",
-    "published": "2026-11-29T09:42:56+00:00",
-    "channel": "MizzimaTV",
-    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
-    "time": "09:42:56",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=H83adMeFbLI"
-  },
-  {
-    "title": "အိန္ဒိယ၏ အင်ဒို-ပစိဖိတ် သံတမန်ရေးရာ (ASEAN နှင့် Quad ထိပ်သီးအစည်းအဝေးများ) | South Asia Focus",
-    "video_id": "jG55ZSIMgQc",
-    "published": "2026-11-29T09:30:53+00:00",
-    "channel": "MizzimaTV",
-    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
-    "time": "09:30:53",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=jG55ZSIMgQc"
-  },
-  {
-    "title": "စစ်အာဏာရှင်သမ္မတနဲ့ ထိုင်းဝန်ကြီးချုပ် အနုထင်တို့ ဟနွိုင်းမှာ တွေ့ဆုံ- DVB News",
-    "video_id": "Ug2x9fgn_zs",
-    "published": "2026-11-29T09:30:06+00:00",
-    "channel": "DVB TV News",
-    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
-    "time": "09:30:06",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=Ug2x9fgn_zs"
-  },
-  {
-    "title": "Robots roam Singapore's urban AI testing ground",
-    "video_id": "8D7RGiXybUY",
-    "published": "2026-11-29T09:12:59+00:00",
-    "channel": "MizzimaTV",
-    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
-    "time": "09:12:59",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=8D7RGiXybUY"
-  },
-  {
-    "title": "ရုပ်သံဟောင်းကို အသုံးပြုပြီး ရိုဟင်ဂျာတွေ သောင်းကျန်းခဲ့တယ်လို့ သတင်းအမှားဖြန့်ဝေ (ရုပ်သံ)",
-    "video_id": "rPnBy8XrQ58",
-    "published": "2026-11-29T09:10:21+00:00",
-    "channel": "MizzimaTV",
-    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
-    "time": "09:10:21",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=rPnBy8XrQ58"
-  },
-  {
-    "title": "အိန္ဒိယနိုင်ငံက Meta ရုံး အပြင်ဘက်မှာ ဆန္ဒပြသူတွေကို ရဲတပ်ဖွဲ့က ဖမ်းဆီးထိန်းသိမ်း- DVB News",
-    "video_id": "SoOMAPLcEL0",
-    "published": "2026-11-29T09:00:29+00:00",
-    "channel": "DVB TV News",
-    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
-    "time": "09:00:29",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=SoOMAPLcEL0"
-  },
-  {
-    "title": "\"အမေ့မှာ အသည်းနှလုံး မရှိတော့ဘူး၊ ကလေးရေ...\"",
-    "video_id": "nWqUatS6018",
-    "published": "2026-11-29T08:36:10+00:00",
-    "channel": "Myanmar Now News",
-    "channel_id": "UCKud809KUMIyNhqwuy5JeFw",
-    "time": "08:36:10",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=nWqUatS6018"
-  },
-  {
-    "title": "DVB Digital ညနေ ၃ နာရီ သတင်း (၂၉ ရက် နိုဝင်ဘာလ ၂၀၂၆)",
-    "video_id": "OFWBOpaysDo",
-    "published": "2026-11-29T08:30:07+00:00",
-    "channel": "DVB TV News",
-    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
-    "time": "08:30:07",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=OFWBOpaysDo"
-  },
-  {
-    "title": "DMG သတင်းဌာနက တင်ဆက်တဲ့ “မျက်မှောက်ခေတ် ရခိုင်ပြည်” သတင်းကဏ္ဍ",
-    "video_id": "_nteS7YN06k",
-    "published": "2026-11-29T07:31:38+00:00",
-    "channel": "MizzimaTV",
-    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
-    "time": "07:31:38",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=_nteS7YN06k"
-  },
-  {
-    "title": "နေပြည်တော်မှာ ICJ ကန့်ကွက်ပွဲအတွက် တဌာနကို ဝန်ထမ်း ၃၀ထက်မနည်း လာဖို့ ညွှန်ကြား- DVB News",
-    "video_id": "JjktGG-y5-s",
-    "published": "2026-11-29T07:23:06+00:00",
-    "channel": "DVB TV News",
-    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
-    "time": "07:23:06",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=JjktGG-y5-s"
-  },
-  {
-    "title": "ငလျင်ကြောင့် လေယာဉ်မဆင်းနိုင်ဘဲ ပြန်လည်ပျံတက်ခဲ့ရ- BBC News မြန်မာ",
-    "video_id": "dbBNNVvWexc",
-    "published": "2026-11-29T07:11:18+00:00",
-    "channel": "BBC News မြန်မာ",
-    "channel_id": "UCd9maKo3B6jX8pCPzLa2hvA",
-    "time": "07:11:18",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=dbBNNVvWexc"
-  },
-  {
-    "title": "Khit Thit Afternoon News | 29 November 2026",
-    "video_id": "W_QPjKqJsfk",
-    "published": "2026-11-29T06:00:18+00:00",
-    "channel": "Khit Thit Media",
-    "channel_id": "UCktBWlYbAf4en-pWyyTqRwg",
-    "time": "06:00:18",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=W_QPjKqJsfk"
-  },
-  {
-    "title": "အမေရိကန်လေတပ်ရဲ့  ကွန်ပျူတာစနစ် ဟက်ကာတွေရဲ့ ထိုးဖောက်ဝင်ရောက်ခြင်း ခံရ- DVB News",
-    "video_id": "ilkrwSwN5gM",
-    "published": "2026-11-29T06:00:01+00:00",
-    "channel": "DVB TV News",
-    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
-    "time": "06:00:01",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=ilkrwSwN5gM"
-  },
-  {
-    "title": "Myanmar junta launches wave of deadly airstrikes a week after genocide ruling",
-    "video_id": "X2777oMSsIc",
-    "published": "2026-11-29T05:37:48+00:00",
-    "channel": "Myanmar Now News",
-    "channel_id": "UCKud809KUMIyNhqwuy5JeFw",
-    "time": "05:37:48",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=X2777oMSsIc"
-  },
-  {
-    "title": "(ရခိုင်) တိုင်းရင်းသားဘာသာ သတင်းအစီအစဉ် - DVB",
-    "video_id": "1AC4g5JtlK8",
-    "published": "2026-11-29T05:16:28+00:00",
-    "channel": "DVB TV News",
-    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
-    "time": "05:16:28",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=1AC4g5JtlK8"
-  },
-  {
-    "title": "ငွေဈေး ရွှေဈေး (၂၉ ရက် နိုဝင်ဘာလ ၂၀၂၆ မနက်ပိုင်း)",
-    "video_id": "ou_nkStGtgk",
-    "published": "2026-11-29T04:47:54+00:00",
-    "channel": "DVB TV News",
-    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
-    "time": "04:47:54",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=ou_nkStGtgk"
-  },
-  {
-    "title": "DVB Digital မနက် ၁၁ နာရီ သတင်း (၂၉ ရက် နိုဝင်ဘာလ ၂၀၂၆)",
-    "video_id": "-fCgN9yPy0Q",
-    "published": "2026-11-29T04:30:10+00:00",
-    "channel": "DVB TV News",
-    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
-    "time": "04:30:10",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=-fCgN9yPy0Q"
-  },
-  {
-    "title": "ဆင်ပေါင်ဝဲ အလှူပွဲ ဗုံးကြဲတိုက်ခိုက်ခံရမှု အရပ်သား ၂၀ နဲ့ ရဲဘော် ၉ ဦး သေဆုံး- DVB News",
-    "video_id": "Mv12tEWptk8",
-    "published": "2026-11-29T03:43:32+00:00",
-    "channel": "DVB TV News",
-    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
-    "time": "03:43:32",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=Mv12tEWptk8"
-  },
-  {
-    "title": "နှစ်တစ်ရာပြည့် ဗိုလ်ချုပ်စျေး - BBC News မြန်မာ",
-    "video_id": "FRnca1QjPms",
-    "published": "2026-11-29T03:30:09+00:00",
-    "channel": "BBC News မြန်မာ",
-    "channel_id": "UCd9maKo3B6jX8pCPzLa2hvA",
-    "time": "03:30:09",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=FRnca1QjPms"
-  },
-  {
-    "title": "ပီရူးလေဆိပ်မှာ  သက်ရှိ ပင့်ကူ၊ ကင်းမြီးကောက်တွေနဲ့ ကင်းခြေများတွေ ဖမ်းဆီးရမိ- DVB News",
-    "video_id": "YCOdYCFoGMs",
-    "published": "2026-11-29T03:16:06+00:00",
-    "channel": "DVB TV News",
-    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
-    "time": "03:16:06",
-    "date": "2026-11-29",
-    "youtube_link": "https://www.youtube.com/watch?v=YCOdYCFoGMs"
   }
 ]
