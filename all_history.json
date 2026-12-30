@@ -1,5 +1,335 @@
 [
   {
+    "title": "Pope calls for 'constructive dialogue' between US and Cuba",
+    "video_id": "GLfwIHAvCGk",
+    "published": "2026-12-30T17:03:20+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "17:03:20",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=GLfwIHAvCGk"
+  },
+  {
+    "title": "Ukrainian war veteran rebuilds life with wife's support",
+    "video_id": "EF_yHIubgtY",
+    "published": "2026-12-30T16:29:51+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "16:29:51",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=EF_yHIubgtY"
+  },
+  {
+    "title": "တောင်ငူလေတပ် ဒရုန်းနဲ့ တိုက်ခိုက်ခံရ",
+    "video_id": "uBNdi3Ol6wY",
+    "published": "2026-12-30T16:19:17+00:00",
+    "channel": "BBC News မြန်မာ",
+    "channel_id": "UCd9maKo3B6jX8pCPzLa2hvA",
+    "time": "16:19:17",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=uBNdi3Ol6wY"
+  },
+  {
+    "title": "ဘားအံ ငြိမ်းချမ်းရေးညီလာခံကို KNU ဘယ်လိုမြင်လဲ- DVB News",
+    "video_id": "ailQsY_WCGQ",
+    "published": "2026-12-30T15:45:11+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "15:45:11",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=ailQsY_WCGQ"
+  },
+  {
+    "title": "DVB TV 📺 နိုင်ငံတကာ သတင်း 🌎 (World News Morning December 31th) 📣",
+    "video_id": "ci89b9_DLQc",
+    "published": "2026-12-30T15:25:22+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "15:25:22",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=ci89b9_DLQc"
+  },
+  {
+    "title": "ဒိုက်ဦးအကျဉ်းဦးစီးအရာရှိ အမျိုးသမီးနိုင်ကျဉ်းတွေအပေါ် စနစ်တကျ ဖိနှိပ်နေ- DVB News",
+    "video_id": "S6WDNNNSz-I",
+    "published": "2026-12-30T15:15:11+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "15:15:11",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=S6WDNNNSz-I"
+  },
+  {
+    "title": "နှစ်သစ်ကူးပွဲတော်ကာလမှာ ထိုင်းရောက်မြန်မာတွေ ဘာတွေသတိထားသင့်လဲ- DVB News",
+    "video_id": "EEdaiFgQJok",
+    "published": "2026-12-30T15:10:23+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "15:10:23",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=EEdaiFgQJok"
+  },
+  {
+    "title": "ပျော်ဘွယ်မြို့ပေါ်က အိမ်ခြေ သုံးရားနီးပါး မီးရထားမြေမလွတ်လို့ ဖျက်ဆီးခံရ- DVB News",
+    "video_id": "tnKVVZbnLrI",
+    "published": "2026-12-30T15:03:05+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "15:03:05",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=tnKVVZbnLrI"
+  },
+  {
+    "title": "အမေရိကန်အစိုးရ ကျန်းမာရေးမူ အပြောင်းအလဲ မြန်မာတွေအပေါ် သက်ရောက်မှု- DVB News",
+    "video_id": "nDJ5N7teCjo",
+    "published": "2026-12-30T14:46:50+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "14:46:50",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=nDJ5N7teCjo"
+  },
+  {
+    "title": "ထိုင်းရောက် မြန်မာအပါ ရွှေ့ပြောင်းလုပ်သား ၂ သန်းကျော် ၂ နှစ်သက်တမ်းတိုးခွင့်ရ- DVB News",
+    "video_id": "54dPAJmn3Mo",
+    "published": "2026-12-30T14:45:08+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "14:45:08",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=54dPAJmn3Mo"
+  },
+  {
+    "title": "ပြည်ပပြန်ပို့ငွေ တိုးရဖို့ ကော်မတီဖွဲ့ - ဘီဘီစီ မြန်မာတီဗီ - ၃၀ ဒီဇင်ဘာ ၂၀၂၆",
+    "video_id": "u98i0unzzP4",
+    "published": "2026-12-30T14:32:07+00:00",
+    "channel": "BBC News မြန်မာ",
+    "channel_id": "UCd9maKo3B6jX8pCPzLa2hvA",
+    "time": "14:32:07",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=u98i0unzzP4"
+  },
+  {
+    "title": "Today Top Stories 30 December",
+    "video_id": "LEIh5Uqs5Ho",
+    "published": "2026-12-30T14:30:00+00:00",
+    "channel": "Khit Thit Media",
+    "channel_id": "UCktBWlYbAf4en-pWyyTqRwg",
+    "time": "14:30:00",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=LEIh5Uqs5Ho"
+  },
+  {
+    "title": "ကျင်ဒွေးအပြီး မတူပီနဲ့ ပလက်ဝဘက် စစ်တပ် ဦးတည်နိုင် - DVB News",
+    "video_id": "97IWGBR2GVI",
+    "published": "2026-12-30T14:16:59+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "14:16:59",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=97IWGBR2GVI"
+  },
+  {
+    "title": "ကြံခင်းမှာ လူငယ်တွေကို စစ်မှုထမ်းဖို့ ညအချိန် အိမ်ထဲထိဝင်ဖမ်းနေ - DVB News",
+    "video_id": "XVzZsHTkECc",
+    "published": "2026-12-30T14:00:03+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "14:00:03",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=XVzZsHTkECc"
+  },
+  {
+    "title": "တောင်ငူ လေတပ်စခန်းကို ဒရုန်းတွေ သုံးပြီး တော်လှန်ရေးအဖွဲ့တွေ တိုက်ခိုက်",
+    "video_id": "tkQbWemviwM",
+    "published": "2026-12-30T13:46:57+00:00",
+    "channel": "BBC News မြန်မာ",
+    "channel_id": "UCd9maKo3B6jX8pCPzLa2hvA",
+    "time": "13:46:57",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=tkQbWemviwM"
+  },
+  {
+    "title": "DVB TV နေ့စဉ်သတင်း အနှစ်ချုပ် - Daily News Briefing (30.12.2026)",
+    "video_id": "EgHiVCCI-7w",
+    "published": "2026-12-30T13:30:08+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "13:30:08",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=EgHiVCCI-7w"
+  },
+  {
+    "title": "ဒီဇင်ဘာလ ၃၀ ရက်၊ ည ၇ နာရီ၊ The Mizzima Primetime မဇ္စျိမသတင်းအစီအစဥ်",
+    "video_id": "jirjtsOitmQ",
+    "published": "2026-12-30T13:23:41+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "13:23:41",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=jirjtsOitmQ"
+  },
+  {
+    "title": "ဒီဇင်ဘာလ ၃၀  ရက်၊ ည ၇ နာရီ မဇ္ဈိမ သတင်းအစီအစဉ်",
+    "video_id": "e28RJKeU5kU",
+    "published": "2026-12-30T13:13:59+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "13:13:59",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=e28RJKeU5kU"
+  },
+  {
+    "title": "DVB Digital ည ၇ နာရီ သတင်း (၃၀ ရက် ဒီဇင်ဘာလ ၂၀၂၆)",
+    "video_id": "dI7GK5eGk48",
+    "published": "2026-12-30T12:30:07+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "12:30:07",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=dI7GK5eGk48"
+  },
+  {
+    "title": "အီရန်နဲ့ စစ်ပွဲအဆုံးသတ်ဖို့ နီးစပ်နေပြီလို့ သမ္မတထရမ့် ပြော - DVB News",
+    "video_id": "0TFbFbKdezE",
+    "published": "2026-12-30T12:00:07+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "12:00:07",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=0TFbFbKdezE"
+  },
+  {
+    "title": "DVB Digital မနက် ၇ နာရီ သတင်း (၃၁ ရက် ဒီဇင်ဘာလ ၂၀၂၆)",
+    "video_id": "mMyXK1-VfX4",
+    "published": "2026-12-30T11:52:00+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "11:52:00",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=mMyXK1-VfX4"
+  },
+  {
+    "title": "ကျူးဘားကို အမေရိကန်တိုက်ခိုက်မှု နိုင်ငံတကာဥပဒေချိုးဖောက်ဟု ကုလသမဂ္ဂအကြီးအကဲ ရှုတ်ချ",
+    "video_id": "PHTyMHol_eU",
+    "published": "2026-12-30T11:48:17+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "11:48:17",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=PHTyMHol_eU"
+  },
+  {
+    "title": "၂၀၂၆ ခုနှစ် ရုပ်ရှင်လက်မှတ်ရောင်းအား စံချိန်တင်မြင့်တက်၊ ရုပ်ရှင်ရုံဟောင်းများ ပြန်လည်အသက်ဝင်လာ",
+    "video_id": "eBdRwa3vFos",
+    "published": "2026-12-30T11:41:59+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "11:41:59",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=eBdRwa3vFos"
+  },
+  {
+    "title": "ကျူးဘားကို အမေရိကန်တိုက်ခိုက်မှု နိုင်ငံတကာဥပဒေချိုးဖောက်ဟု ကုလသမဂ္ဂအကြီးအကဲ ရှုတ်ချ(ရုပ်သံ)",
+    "video_id": "IpqerQx2FVQ",
+    "published": "2026-12-30T11:40:48+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "11:40:48",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=IpqerQx2FVQ"
+  },
+  {
+    "title": "၂၀၂၆ ခုနှစ် ရုပ်ရှင်လက်မှတ်ရောင်းအား စံချိန်တင်မြင့်တက်၊ ရုပ်ရှင်ရုံဟောင်းများ ပြန်လည်အသက်ဝင်လာ",
+    "video_id": "bVCGFisXQ2o",
+    "published": "2026-12-30T11:34:06+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "11:34:06",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=bVCGFisXQ2o"
+  },
+  {
+    "title": "မူးယစ်ဆေးစာရင်းဝင် ဘိန်းစာရွက် - BBC News မြန်မာ",
+    "video_id": "2Z-tHX1fe3M",
+    "published": "2026-12-30T11:30:04+00:00",
+    "channel": "BBC News မြန်မာ",
+    "channel_id": "UCd9maKo3B6jX8pCPzLa2hvA",
+    "time": "11:30:04",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=2Z-tHX1fe3M"
+  },
+  {
+    "title": "တောင်ငူလေတပ်ကို ဒရုန်းနဲ့တိုက်ခိုက်၊ တိုက်လေယာဉ်တစ်စီးထက်မနည်း ပျက်စီး - DVB News",
+    "video_id": "0JJwXwPC6Vk",
+    "published": "2026-12-30T11:15:08+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "11:15:08",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=0JJwXwPC6Vk"
+  },
+  {
+    "title": "မြန်မာရွှေက နီပြီး ထိုင်းရွှေက ဘာလို့ ပိုဝါနေတာလဲ - BBC News မြန်မာ",
+    "video_id": "2i5WGeF6XZI",
+    "published": "2026-12-30T11:00:02+00:00",
+    "channel": "BBC News မြန်မာ",
+    "channel_id": "UCd9maKo3B6jX8pCPzLa2hvA",
+    "time": "11:00:02",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=2i5WGeF6XZI"
+  },
+  {
+    "title": "Khit Thit Evening News | 30 December 2026",
+    "video_id": "duGyB-Af_uI",
+    "published": "2026-12-30T11:00:01+00:00",
+    "channel": "Khit Thit Media",
+    "channel_id": "UCktBWlYbAf4en-pWyyTqRwg",
+    "time": "11:00:01",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=duGyB-Af_uI"
+  },
+  {
+    "title": "ဒီဇင်ဘာလ ၃၀ ရက်နေ့၊ ညနေ ၅ နာရီထိ နောက်ဆုံးရငွေစျေးနှုန်းများ",
+    "video_id": "fjSEyU1M0bM",
+    "published": "2026-12-30T10:45:07+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "10:45:07",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=fjSEyU1M0bM"
+  },
+  {
+    "title": "From Punch to Merlin, the animals that stole hearts in 2026",
+    "video_id": "cNRAfen19T8",
+    "published": "2026-12-30T10:34:36+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "10:34:36",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=cNRAfen19T8"
+  },
+  {
+    "title": "ဒီမြေပေါ်မှာ ဘယ်သူမှ အညံ့မခံဘူး \" ဟု ကျူးဘား တုံ့ပြန်- DVB News",
+    "video_id": "hFB3Y2EPZAg",
+    "published": "2026-12-30T10:30:12+00:00",
+    "channel": "DVB TV News",
+    "channel_id": "UCuaRmKJLYaVMDHrnjhWUcHw",
+    "time": "10:30:12",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=hFB3Y2EPZAg"
+  },
+  {
+    "title": "ဒီဇင်ဘာလ ၃၀ ရက်နေ့ ၊ ညနေ ၅ နာရီထိ နောက်ဆုံးရ စျေးနှုန်းများ",
+    "video_id": "S_sU-Jzvj8g",
+    "published": "2026-12-30T10:30:10+00:00",
+    "channel": "MizzimaTV",
+    "channel_id": "UCk9f0cLiMmtchQySOogzoig",
+    "time": "10:30:10",
+    "date": "2026-12-30",
+    "youtube_link": "https://www.youtube.com/watch?v=S_sU-Jzvj8g"
+  },
+  {
     "title": "နေ့စဉ် မိုးလေဝသ ခန့်မှန်းချက် - DVB Weather (၃၀ ရက် ဒီဇင်ဘာလ ၂၀၂၆ ညနေပိုင်း)",
     "video_id": "5D3A38_ixag",
     "published": "2026-12-30T09:37:53+00:00",
